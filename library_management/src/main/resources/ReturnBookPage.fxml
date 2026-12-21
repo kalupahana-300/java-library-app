@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="480.0" prefWidth="729.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ReturnBookPageControler">
+   <children>
+      <Label layoutX="36.0" layoutY="28.0" prefHeight="30.0" prefWidth="202.0" text="Return Book Page" textFill="#1619f0">
+         <font>
+            <Font name="System Bold" size="19.0" />
+         </font>
+      </Label>
+      <MenuButton layoutX="556.0" layoutY="31.0" mnemonicParsing="false" text="MenuButton" textFill="#ec3838">
+        <items>
+          <MenuItem mnemonicParsing="false" text="Action 1" />
+          <MenuItem mnemonicParsing="false" text="Action 2" />
+        </items>
+      </MenuButton>
+      <Label layoutX="60.0" layoutY="105.0" prefHeight="26.0" prefWidth="186.0" text="Select borrowed book ">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="60.0" layoutY="205.0" prefHeight="26.0" prefWidth="186.0" text="Member Name">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="60.0" layoutY="240.0" prefHeight="26.0" prefWidth="186.0" text="Borrowed date ">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="60.0" layoutY="282.0" prefHeight="26.0" prefWidth="186.0" text="Due date ">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Label>
+      <Label layoutX="60.0" layoutY="309.0" prefHeight="26.0" prefWidth="186.0" text="Return date ">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Button fx:id="bookRturn1" layoutX="513.0" layoutY="352.0" mnemonicParsing="false" onAction="#bookReturn1" text="Book Return  " textFill="#fa50d6">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

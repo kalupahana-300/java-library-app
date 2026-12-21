@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="517.0" prefWidth="749.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="AddMemmberContoler">
+   <children>
+      <Label layoutX="78.0" layoutY="65.0" prefHeight="18.0" prefWidth="295.0" text="Add Memmber " textFill="#1319ad">
+         <font>
+            <Font name="System Bold" size="26.0" />
+         </font>
+      </Label>
+      <MenuButton fx:id="menuButton3" layoutX="574.0" layoutY="72.0" mnemonicParsing="false" text="MenuButton" textFill="#df5050">
+        <items>
+            <MenuItem mnemonicParsing="false" onAction="#openMainDashboard1" text="Main Dashboard  " />
+            <MenuItem mnemonicParsing="false" onAction="#openAddBookPage1" text="Add Book Page " />
+            <MenuItem mnemonicParsing="false" onAction="#openAddMemberPage1" text="Add Member Page " />
+            <MenuItem mnemonicParsing="false" onAction="#openIssueBookPage1" text="Issue Book Page " />
+            <MenuItem mnemonicParsing="false" onAction="#openReturnBookPage1" text="Return Book Page " />
+            <MenuItem mnemonicParsing="false" onAction="#openBorrowingHistoryPage1" text="Borrowing History Page  " />
+            <MenuItem mnemonicParsing="false" onAction="#openLogOut1" text="Log Out -&gt;" />
+        </items>
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </MenuButton>
+      <Label layoutX="84.0" layoutY="153.0" prefHeight="26.0" prefWidth="139.0" text="Memmber ID     :">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="84.0" layoutY="335.0" prefHeight="26.0" prefWidth="139.0" text="Address              :">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="84.0" layoutY="203.0" prefHeight="26.0" prefWidth="139.0" text="Full Name          :">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="84.0" layoutY="249.0" prefHeight="26.0" prefWidth="139.0" text="Email                  :">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="84.0" layoutY="293.0" prefHeight="26.0" prefWidth="139.0" text="Phone Number  :">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <TextField layoutX="241.0" layoutY="154.0" prefHeight="26.0" prefWidth="338.0" />
+      <TextField layoutX="241.0" layoutY="203.0" prefHeight="26.0" prefWidth="338.0" />
+      <TextField layoutX="241.0" layoutY="249.0" prefHeight="26.0" prefWidth="338.0" />
+      <TextField layoutX="241.0" layoutY="293.0" prefHeight="26.0" prefWidth="338.0" />
+      <TextField layoutX="241.0" layoutY="335.0" prefHeight="26.0" prefWidth="338.0" />
+      <Button fx:id="registerButton" layoutX="534.0" layoutY="428.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="104.0" text="Register" textFill="#1a761a">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
